@@ -7,4 +7,4 @@ For example, the options add and remvoe songs don't actually add or remove songs
 
 Another thing I could have improved was how the songs are laid out. When the user selects the list songs or popular songs option, the songs appear quite cluttered. I feel that I could have improved this by seperating them, leaving a blank line between each song. I could have also improved the application by using colours in my text in order to make the console window much more presentable opposed to the boring black and white look.
 
-Overall, I feel that I have created a decent program despite my limited knowledge on the Java languagae.
+Overall, I feel that I have created a decent program despite my limited knowledge regarding the Java languagae.
