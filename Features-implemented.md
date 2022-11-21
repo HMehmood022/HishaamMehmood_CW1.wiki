@@ -14,3 +14,18 @@ The options are presented to the user using the console interface, as shown belo
 
 The user then inputs a number which correlates with the option they want to select. 
 For example, if they wanted to select option 1 they would enter the number 1.
+
+Each option has a different output. 
+
+Option 1 presents the list of songs: 
+
+<img width="404" alt="Screenshot 2022-11-21 131138" src="https://user-images.githubusercontent.com/114756188/203063877-5c251918-3490-414d-a331-a1bb9dbd763d.png"> 
+
+Option 2 allows the user to add a song to the list as show below:
+
+![image](https://user-images.githubusercontent.com/114756188/203064490-bfa185e4-2f99-4907-9b68-60839292ad6c.png)
+
+
+
+
+
