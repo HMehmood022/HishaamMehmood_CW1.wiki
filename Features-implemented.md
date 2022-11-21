@@ -6,4 +6,5 @@ My Songlist applicatio contains four major features:
 4- The user is able to filter the songs based on their popularity.
 
 The options are presented to the user using the console interface, as shown below:
+
 <img width="240" alt="Output_Main" src="https://user-images.githubusercontent.com/114756188/203062962-8ba405f5-1188-4e8f-a4a1-857cc2fcf68b.png">
