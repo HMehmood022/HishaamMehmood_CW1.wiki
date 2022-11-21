@@ -21,9 +21,24 @@ Option 1 presents the list of songs:
 
 <img width="404" alt="Screenshot 2022-11-21 131138" src="https://user-images.githubusercontent.com/114756188/203063877-5c251918-3490-414d-a331-a1bb9dbd763d.png"> 
 
-Option 2 allows the user to add a song to the list as show below:
+Option 2 allows the user to add a song to the list as shown below:
 
 ![image](https://user-images.githubusercontent.com/114756188/203064490-bfa185e4-2f99-4907-9b68-60839292ad6c.png)
+
+Option 3 allows the user to remove a song from the list as shown below:
+
+![image](https://user-images.githubusercontent.com/114756188/203064971-a50c30e4-4308-4004-9ce8-17f76dd5f819.png)
+
+
+Option 4 allows the user to filter songs based on popularity:
+
+![image](https://user-images.githubusercontent.com/114756188/203065062-d6397a43-7bd1-47d4-875c-91c237cf1a3a.png)
+
+
+
+
+
+
 
 
 
