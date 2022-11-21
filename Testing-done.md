@@ -9,6 +9,43 @@ The following is the desired output:
 
 ![image](https://user-images.githubusercontent.com/114756188/203066277-909cade5-6f7f-4570-83a0-3796161ab464.png)
 
-And when I mistyped my code, I was met with an error such as this:
+And when I mistyped my code, I was met with a complimation error such as this:
 
 ![image](https://user-images.githubusercontent.com/114756188/203066639-1392ad9a-2d3d-4b7c-abff-c906301bf1e6.png)
+
+ I created my first Arraylist which would display the songs alongside their respective plays. I then bound this arraylist to the first option; "1. List all songs". The general idea was that the user would be met with a list of songs:
+
+![image](https://user-images.githubusercontent.com/114756188/203068011-be15771c-0115-406c-8690-431413fcb4bb.png)
+
+In order to test this, I ran the program and entered the option number. And was met with the desired output. One of the most common errors I faced was a complimation error, this was mainly due to me using classes, methods etc in the wrong context and/or mistyping.
+
+The next thing I needed to test was the add song feature. The desired result was for the user to be presented with a output asking them which song they would like to add to the list. To test this, I ran the program and was met with the following output:
+
+![image](https://user-images.githubusercontent.com/114756188/203069187-fa73698d-523b-4f38-b979-d7c017d3ea6b.png)
+
+I was able to enter my chosen song and then was met with a message saying "added song *song name here* by *artist here* to the list.":
+
+![image](https://user-images.githubusercontent.com/114756188/203069508-3ff6fb34-40a6-486c-ad46-d972f4be9c45.png)
+
+The third option presented is remove song. The idea of this option is that the user is able to enter a song from the list they wish to remove.
+The desired output would ask the user which song they would like to remove from the list:
+
+![image](https://user-images.githubusercontent.com/114756188/203069868-e86bf350-ab06-4ee3-8bb9-4db8d6de4945.png)
+
+Upon entering a song they wish to remove, the user is presented with an output saying "Removed *Song name* by *artist* from the list."
+For example, I entered Thriller by Micheal Jackson as seen below:
+
+![image](https://user-images.githubusercontent.com/114756188/203071469-e40a8c2b-961e-4920-b370-6634c327339e.png)
+
+And lastly, the fourth option had to be tested. The fourth option is the option to filter the songs in the list based on their popularity/number of plays. In order to achieve this, I had to create a new arraylist and sort the songs by most amount of plays to least. The user will be presented with the following output if they select the fourt option:
+
+![image](https://user-images.githubusercontent.com/114756188/203071971-36cb6718-9c78-4c43-a511-7953a51c5fd7.png)
+
+As you can see, testing was an extremely straightforward yet important factor in the development of my application. I emphasise on the importantace because without testing, my application would likely not run well or at all. 
+
+
+
+
+
+
+
