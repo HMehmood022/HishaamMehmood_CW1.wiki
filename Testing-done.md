@@ -13,7 +13,7 @@ And when I mistyped my code, I was met with a complimation error such as this:
 
 ![image](https://user-images.githubusercontent.com/114756188/203066639-1392ad9a-2d3d-4b7c-abff-c906301bf1e6.png)
 
- I created my first Arraylist which would display the songs alongside their respective plays. I then bound this arraylist to the first option; "1. List all songs". The general idea was that the user would be met with a list of songs:
+ I created my Arraylist which would display the songs alongside their respective plays. When the user selected option 1, they will be met with the list and the elements within it:
 
 ![image](https://user-images.githubusercontent.com/114756188/203068011-be15771c-0115-406c-8690-431413fcb4bb.png)
 
