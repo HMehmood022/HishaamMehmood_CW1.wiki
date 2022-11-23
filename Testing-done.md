@@ -26,14 +26,22 @@ The next thing I needed to test was the add song feature. The desired result was
 
 I was able to enter my chosen song along with its details and then was met with a message saying "Your chosen song has been added to the list. Please enter the number 1 to view it in the songlist":
 
-![image](https://user-images.githubusercontent.com/114756188/203069508-3ff6fb34-40a6-486c-ad46-d972f4be9c45.png)
+![image](https://user-images.githubusercontent.com/114756188/203653405-20354549-277a-4d41-826d-5d5653879004.png)
+
+I then entered the number 1 to see if it would appear in the Arraylist:
+
+![image](https://user-images.githubusercontent.com/114756188/203654344-beaf5bdc-1927-459d-bcbd-9f87d9a94144.png)
+
+ I was met with my chosen song being added to the list of songs as number 11.
+
 
 The third option presented is remove song. The idea of this option is that the user is able to enter a song from the list they wish to remove.
-The desired output would ask the user which song they would like to remove from the list:
+The desired output would ask the user which song number they would like to remove from the list:
 
-![image](https://user-images.githubusercontent.com/114756188/203069868-e86bf350-ab06-4ee3-8bb9-4db8d6de4945.png)
+![image](https://user-images.githubusercontent.com/114756188/203654777-af0bf286-2b91-465f-b2c8-4f891b1e9b23.png)
 
-Upon entering a song they wish to remove, the user is presented with an output saying "Removed *Song name* by *artist* from the list."
+
+Upon entering a song they wish to remove, the user is presented with an output saying "Removed the "
 For example, I entered Thriller by Micheal Jackson as seen below:
 
 ![image](https://user-images.githubusercontent.com/114756188/203071469-e40a8c2b-961e-4920-b370-6634c327339e.png)
