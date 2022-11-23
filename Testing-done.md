@@ -15,15 +15,16 @@ And when I mistyped my code, I was met with a complimation error such as this:
 
  I created my Arraylist which would display the songs alongside their respective plays. When the user selected option 1, they will be met with the list and the elements within it:
 
-![image](https://user-images.githubusercontent.com/114756188/203068011-be15771c-0115-406c-8690-431413fcb4bb.png)
+![image](https://user-images.githubusercontent.com/114756188/203652224-d95425fb-05e1-491c-8509-6f57b458fbf7.png)
+
 
 In order to test this, I ran the program and entered the option number. And was met with the desired output. One of the most common errors I faced was a complimation error, this was mainly due to me using classes, methods etc in the wrong context and/or mistyping.
 
-The next thing I needed to test was the add song feature. The desired result was for the user to be presented with a output asking them which song they would like to add to the list. To test this, I ran the program and was met with the following output:
+The next thing I needed to test was the add song feature. The desired result was for the user to be presented with a output asking them which song they would like to add to the list, along with the artist name and amount of plays. To test this, I ran the program and was met with the following output:
 
-![image](https://user-images.githubusercontent.com/114756188/203069187-fa73698d-523b-4f38-b979-d7c017d3ea6b.png)
+![image](https://user-images.githubusercontent.com/114756188/203652353-dbb94352-1757-4b10-8699-cfe791cd4cb4.png)
 
-I was able to enter my chosen song and then was met with a message saying "added song *song name here* by *artist here* to the list.":
+I was able to enter my chosen song along with its details and then was met with a message saying "Your chosen song has been added to the list. Please enter the number 1 to view it in the songlist":
 
 ![image](https://user-images.githubusercontent.com/114756188/203069508-3ff6fb34-40a6-486c-ad46-d972f4be9c45.png)
 
