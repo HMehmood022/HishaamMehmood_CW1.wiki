@@ -41,16 +41,25 @@ The desired output would ask the user which song number they would like to remov
 ![image](https://user-images.githubusercontent.com/114756188/203654777-af0bf286-2b91-465f-b2c8-4f891b1e9b23.png)
 
 
+
+
 Upon entering a song they wish to remove, the user is presented with an output saying "Removed the "
 For example, I entered Thriller by Micheal Jackson as seen below:
 
 ![image](https://user-images.githubusercontent.com/114756188/203071469-e40a8c2b-961e-4920-b370-6634c327339e.png)
 
-And lastly, the fourth option had to be tested. The fourth option is the option to filter the songs in the list based on their popularity/number of plays. In order to achieve this, I had to create a new arraylist and sort the songs by most amount of plays to least. The user will be presented with the following output if they select the fourt option:
+![image](https://user-images.githubusercontent.com/114756188/203655051-ec239613-dd8a-4fde-9c0b-81cd1dcde73d.png)
 
-![image](https://user-images.githubusercontent.com/114756188/203071971-36cb6718-9c78-4c43-a511-7953a51c5fd7.png)
+As you can see, my chosen song was removed.
 
-As you can see, testing was an extremely straightforward yet important factor in the development of my application. I emphasise on the importantace because without testing, my application would likely not run well or at all. 
+And lastly, the fourth option had to be tested. The fourth option is the option to filter the songs in the list based on their popularity/number of plays.
+The user is asked how many plays they would like to filter by. For this example, I chose 300,000. 
+
+![image](https://user-images.githubusercontent.com/114756188/203655184-54ee017a-2c9f-46a4-b38d-37e903e72b87.png)
+
+Songs 6, 7, 8, 9 and 10 are not displayed because they are below the given number of plays.
+
+As you can see, testing was an extremely straightforward yet important factor in the development of my application. I emphasise on the importantace because without testing, my application would likely display the desired ouputs or display at all. 
 
 
 
